@@ -1,7 +1,7 @@
 ---
 title: "Claude MCP Workspace Dashboard"
 date: 2026-12-04
-updated: 2026-12-04 08:15
+updated: 2026-12-04 21:28
 type: dashboard
 tags:
   - dashboard
@@ -12,7 +12,7 @@ pinned: true
 
 # 🤖 Claude MCP Workspace
 
-> **마지막 동기화**: 2026-12-04 08:15 (KST)
+> **마지막 동기화**: 2026-12-04 21:28 (KST)
 > GitHub Actions 자동 연동 ✅
 
 ---
